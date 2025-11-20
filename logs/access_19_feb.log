@@ -1,0 +1,8 @@
+2025-02-18 22:14:21 user=tecnico1 LOGIN_OK desde 10.10.1.21
+2025-02-18 22:15:35 user=sysadmin LOGIN_OK desde 10.10.1.10
+2025-02-18 23:41:12 user=sysadmin SELECT * FROM banco_preguntas;
+2025-02-18 23:42:00 user=sysadmin EXPORT preguntas.csv generado
+2025-02-19 00:12:54 user=admin LOGIN_FAIL desde 190.85.32.11
+2025-02-19 00:45:01 user=tecnico2 CAMBIO_SCRIPT calificacion.py
+2025-02-19 01:15:09 user=anon LOGIN_FAIL desde 190.85.32.11
+2025-02-19 07:12:44 user=coordinacion PUBLICAR resultados.html
